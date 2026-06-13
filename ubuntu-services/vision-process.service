@@ -1,0 +1,12 @@
+[Unit]
+Description=Vision_process
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/Test/apps
+ExecStart= python3 app_process.py
+#Restart=always
+
+[Install]
+WantedBy=multi-user.target

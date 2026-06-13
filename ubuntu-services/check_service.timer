@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Service Monitor every 5 minutes
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=1min
+Unit=check_service.service
+
+[Install]
+WantedBy=timers.target

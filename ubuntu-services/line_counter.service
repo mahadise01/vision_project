@@ -1,0 +1,12 @@
+[Unit]
+Description=Line Counter
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/
+ExecStart= python3 people_counter.py
+#Restart=always
+
+[Install]
+WantedBy=multi-user.target

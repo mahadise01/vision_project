@@ -1,0 +1,12 @@
+[Unit]
+Description=dashboard Application
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/dash/
+ExecStart= python3 pc_status_dash.py
+#Restart=always
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,7 @@
+[Unit]
+Description=Service Monitor for your-service-name
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/home/ubuntu/disk_space_monitor.sh
